@@ -4,21 +4,21 @@
       "id": "p1",
       "name": "Royal Purple",
       "category": "pukeniai",
-      "categoryLabel": "Pukeniai",
+      "categoryLabel": "Pūkeniai",
       "image": "p1.jpeg"
     },
     {
       "id": "p2",
       "name": "Golden Spirit",
       "category": "pukeniai",
-      "categoryLabel": "Pukeniai",
+      "categoryLabel": "Pūkeniai",
       "image": "p2.jpeg"
     },
     {
       "id": "p3",
       "name": "Young Lady",
       "category": "pukeniai",
-      "categoryLabel": "Pukeniai",
+      "categoryLabel": "Pūkeniai",
       "image": "p3.jpeg"
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "g1",
-      "name": "Paprastasis miskantai",
+      "name": "Paprastasis miskantas",
       "category": "miskantai",
       "categoryLabel": "Miskantai",
       "image": "miskantai.jpeg"
@@ -72,56 +72,56 @@
     },
     {
       "id": "u1",
-      "name": "Lietuviskasis putinas",
+      "name": "Lietuviškasis putinas",
       "category": "uoginiai",
       "categoryLabel": "Uoginiai augalai",
       "image": "lietuviskas putinas.jpeg"
     },
     {
       "id": "u2",
-      "name": "Gervuoge",
+      "name": "Gervuogė",
       "category": "uoginiai",
       "categoryLabel": "Uoginiai augalai",
       "image": "u2.jpeg"
     },
     {
       "id": "u3",
-      "name": "Spanguole",
+      "name": "Spanguolė",
       "category": "uoginiai",
       "categoryLabel": "Uoginiai augalai",
       "image": "spanguoles.jpeg"
     },
     {
       "id": "u4",
-      "name": "Vynuoge",
+      "name": "Vynuogė",
       "category": "uoginiai",
       "categoryLabel": "Uoginiai augalai",
       "image": "vynuoges.jpeg"
     },
     {
       "id": "u5",
-      "name": "Muskatine vynuoge",
+      "name": "Muskatinė vynuogė",
       "category": "uoginiai",
       "categoryLabel": "Uoginiai augalai",
       "image": "muskatine vynuoge.jpeg"
     },
     {
       "id": "r1",
-      "name": "Rododendras vokiskas",
+      "name": "Rododendras vokiškas",
       "category": "rododendrai",
       "categoryLabel": "Rododendrai",
       "image": "rododendras vokiskas.jpeg"
     },
     {
       "id": "c1",
-      "name": "Spygliuociai",
+      "name": "Spygliuočiai",
       "category": "spygliuociai",
-      "categoryLabel": "Spygliuociai",
+      "categoryLabel": "Spygliuočiai",
       "image": "spygliuociai.jpeg"
     },
     {
       "id": "d1",
-      "name": "Klevai, Azuolai ir kt.",
+      "name": "Klevai, Ąžuolai ir kt.",
       "category": "medziai",
       "categoryLabel": "Medžiai ir krūmai",
       "image": "Klevai,Ąžuolai,Cersis,Jazminai,Kaštonas raudonžiedis,raudonų kačiukų gluosnis Aso..jpeg"
@@ -138,60 +138,60 @@
       "name": "Totorinis klevas",
       "category": "medziai",
       "categoryLabel": "Medžiai ir krūmai",
-      "image": "totorinis klevas.jpeg"
+      "image": "klevas.jpeg"
     },
     {
       "id": "d4",
-      "name": "Seivamendis Black Lace",
+      "name": "Šeivamedis 'Black Lace'",
       "category": "medziai",
       "categoryLabel": "Medžiai ir krūmai",
       "image": "šeivamedis black lace.jpeg"
     },
     {
       "id": "k1",
-      "name": "Lauko orchideja",
+      "name": "Lauko orchidėja",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "lauko orchideja.jpeg"
     },
     {
       "id": "k2",
-      "name": "Lauko orchideja Bletila",
+      "name": "Lauko orchidėja Bletila",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "lauko orhideja bletila.jpeg"
     },
     {
       "id": "k3",
-      "name": "Kinroze",
+      "name": "Kinrožė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "kinrože.jpeg"
     },
     {
       "id": "k4",
-      "name": "Nakvisa",
+      "name": "Nakišė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "nakvisa.jpeg"
     },
     {
       "id": "k5",
-      "name": "Placiavarpis",
+      "name": "Plačiavarpis",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "placiavarpis.jpeg"
     },
     {
       "id": "k6",
-      "name": "Plaute",
+      "name": "Plautė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "plaute.jpeg"
     },
     {
       "id": "k7",
-      "name": "Pluke japonine",
+      "name": "Plukė japoninė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "pluke japonine.jpeg"
@@ -233,14 +233,14 @@
     },
     {
       "id": "k13",
-      "name": "Rodzersija",
+      "name": "Rodžersija",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "rodzersija.jpeg"
     },
     {
       "id": "k14",
-      "name": "Rudbeckia",
+      "name": "Rudbekija",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "rudbekes.jpeg"
@@ -268,14 +268,14 @@
     },
     {
       "id": "k18",
-      "name": "Raugerskiai",
+      "name": "Raugerškiai",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "raugerškiai.jpeg"
     },
     {
       "id": "k19",
-      "name": "Raugerskiai 2",
+      "name": "Raugerškiai 2",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "raugeskiai2.jpeg"
@@ -289,28 +289,28 @@
     },
     {
       "id": "k21",
-      "name": "šilokai",
+      "name": "Šilokai",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "silokai.jpeg"
     },
     {
       "id": "k22",
-      "name": "šilokai 2",
+      "name": "Šilokai 2",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "silokai2.jpeg"
     },
     {
       "id": "k23",
-      "name": "Sparnuotas ožešknis",
+      "name": "Sparnuotasis ožekšnis",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "sparnuotas oreskis.jpeg"
     },
     {
       "id": "k24",
-      "name": "Tradeskante",
+      "name": "Tradeskantė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "tradaskante balta ir violetine.jpeg"
@@ -324,63 +324,63 @@
     },
     {
       "id": "k26",
-      "name": "Zieme",
+      "name": "Žiemė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "zieme.jpeg"
     },
     {
       "id": "k27",
-      "name": "Melsves",
+      "name": "Melsvės",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "melsves.jpeg"
     },
     {
       "id": "k28",
-      "name": "Melsve, balta plume ir gencijonas",
+      "name": "Melsvė, balta plukė ir gencijonas",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "melsve balta plunmksa ir gencijonas.jpeg"
     },
     {
       "id": "k29",
-      "name": "Pelkines kinrozes",
+      "name": "Pelkinės kinrožės",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "pelkines kinrozes ir kitos.jpeg"
     },
     {
       "id": "k30",
-      "name": "Perkunropes",
+      "name": "Perkūnropės",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "perkunropes.jpeg"
     },
     {
       "id": "k31",
-      "name": "Pūslenis Diablo",
+      "name": "Pūslenis 'Diablo'",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "puslenis diablo.jpeg"
     },
     {
       "id": "k32",
-      "name": "Raudonžiedis kaštonas",
+      "name": "Raudonžiedis kaštonas 'Briotii'",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "raudonziedis kastonas briotii.jpeg"
     },
     {
       "id": "k33",
-      "name": "Raudonėlispis, mėta, melisa",
+      "name": "Raudonėlis, mėta, melisa",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
-      "image": "raudonielis, meta, melisa.jpeg"
+      "image": "raudonelis, meta, melisa.jpeg"
     },
     {
       "id": "k34",
-      "name": "Plačialape uolaskėlė",
+      "name": "Plačialapė uolaskėlė",
       "category": "kiti",
       "categoryLabel": "Kiti augalai",
       "image": "placialape uolaskele.jpeg"
@@ -392,5 +392,5 @@
       "categoryLabel": "Kiti augalai",
       "image": "WhatsApp Image 2026-07-29 at 17.17.48.jpeg"
     }
-  ]
-}
+      ]
+    }
