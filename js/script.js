@@ -68,7 +68,7 @@ function updateCartUI() {
     return {
       id,
       name: plant.name,
-      price: plant.price,
+      price: plant.price || 'Kaina suderinamos',
       qty: cart[id]
     };
   }).filter(Boolean);

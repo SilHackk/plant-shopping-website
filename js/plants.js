@@ -59,10 +59,10 @@ function displayPlants(plants, container = 'plantsGrid') {
       <div class="plant-content">
         <div class="plant-category">${plant.categoryLabel}</div>
         <h3 class="plant-name">${plant.name}</h3>
-        <div class="plant-latin">${plant.latinName}</div>
-        <p class="plant-description">${plant.description}</p>
+        ${plant.latinName ? `<div class="plant-latin">${plant.latinName}</div>` : ''}
+        ${plant.description ? `<p class="plant-description">${plant.description}</p>` : ''}
         <div class="plant-footer">
-          <span class="plant-price">${plant.price}</span>
+          ${plant.price ? `<span class="plant-price">${plant.price}</span>` : ''}
           <button 
             class="add-btn ${isInCart(plant.id) ? 'in-cart' : ''}" 
             onclick="addToCart('${plant.id}')"
