@@ -105,7 +105,8 @@ function updateCartUI() {
 // Atnaujinti mėgstamų UI
 function updateFavsUI() {
   const favCount = Object.keys(favorites).length;
-  document.getElementById('favCount').textContent = favCount;
+  const favCountEl = document.getElementById('favCount');
+  if (favCountEl) favCountEl.textContent = favCount;
 }
 
 // Krepšelio modalas
